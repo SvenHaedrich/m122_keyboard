@@ -19,6 +19,11 @@ Beside the assembled PCB you require:
 - One 8 pin connector for the flat flex coming from the keyboad 5-520315-8 from [AMP](doc/ENG_CD_520355_L2.pdf) DigiKey P/N 5-520315-8-ND
 - One 20 pin connector for the flat flex coming from the keyboad 7-520355-0 from [AMP](doc/ENG_CD_520355_L2.pdf) DigiKey P/N A144436-ND
 
+## USB-C Feedthrough
+
+Optionally, the original spiral cable feedthrough can be replaced by a 3D-printed part that holds a USB-C connector.
+CAD files, required parts and assembly instructions are found in [usb-c-connector](usb-c-connector/README.md).
+
 ## Tools
 
 You need a debug adapter (JLink) with 6 pin [Tag-Connect](https://www.tag-connect.com) for the initial flash programming of the board
@@ -57,6 +62,8 @@ Now, you can install the firmware by simply drag and drop the UF2 file to the mo
 To connect the keyboard to ZMK Studio open this [link](https://zmk.studio/).
 Google's chrome is the preferred browser for this app.
 Select the connection to your keyboard.
+Note that the ZMK Studio only works when the USB connection is actively used by the keyboard.
+So, it might be necessary to shut down the Bluetooth connection.
 You need to press the `studio unlock` key on your keyboard to establish the connection.
 ![Studio unlock key](docs/key_studio_unlock.png)
 
